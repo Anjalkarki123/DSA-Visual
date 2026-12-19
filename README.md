@@ -5,3 +5,4 @@ Interactive, beginner-friendly lessons on data structures and algorithms. Each c
 Chapters: Big-O, arrays, linked lists, stacks & queues, hash tables, recursion, sorting, searching (linear and binary search, basic to advanced), trees & BSTs, heaps, graphs (BFS, DFS, Dijkstra), dynamic programming.
 
 Plain HTML/CSS/JS, no build step: open `index.html` or serve the folder. See `AUTHORING.md` to add or edit a chapter.
+-
