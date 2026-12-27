@@ -302,6 +302,7 @@
 
   /* ---------- router ---------- */
   function route() {
+    if (/^#\/stats/.test(location.hash)) { DSA.nav = null; lastRendered = null; return DSA.renderStats(); }
     if (/^#\/problems/.test(location.hash)) { DSA.nav = null; lastRendered = null; return renderProblems(); }
     const pm = location.hash.match(/^#\/p\/([\w-]+)(?:\/(\d+))?/);
     if (pm) {

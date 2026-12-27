@@ -625,3 +625,12 @@ a.chip:hover { border-color: var(--accent); color: var(--accent); }
   .prow { grid-template-columns: 24px minmax(0, 1fr) auto; }
   .ppat { display: none; }
 }
+
+/* ---------- visitor stats ---------- */
+.vs-tiles { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+.vs-tile { flex: 1 1 150px; padding: 16px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.vs-tile .big { font-size: 32px; font-weight: 800; color: var(--accent); font-family: var(--mono); }
+.vs-days { display: grid; gap: 6px; margin-bottom: 20px; max-width: 640px; }
+.vs-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) 44px; gap: 10px; align-items: center; }
+.vs-track { height: 14px; border-radius: 7px; background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.vs-track i { display: block; height: 100%; background: var(--accent); }
